@@ -40,6 +40,6 @@ Le fonti sono blog di settore e di fornitori, quindi vanno lette come indicazion
 - Foto stock gratuite (Pexels) ottimizzate in WebP; testo alternativo descrittivo. Nessuna foto stock accanto ai nomi dei clienti veri.
 - Per cookie, privacy e fisco: dire sempre che non è consulenza legale.
 
-## Video di accompagnamento (da decidere)
+## Video: scartati
 
-Ipotesi: un breve video per ogni articolo (30-60 secondi) che riassume il concetto, da pubblicare nella pagina e sui social. Da definire: strumento (generazione con AI o montaggio da screenshot), voce, sottotitoli e costo dei crediti.
+Decisione del 28/11/2026: niente video generati per il blog (provato un solo test con Higgsfield, poi annullato). Ogni articolo è testo, più foto stock Pexels e, solo se serve a spiegare, un'immagine ad hoc tecnica.
