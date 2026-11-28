@@ -1,16 +1,21 @@
-# HablaSmart Manual
+# Habla Smart â€” Manuale della web agency
 
-Repository ufficiale del sistema editoriale HablaSmart.
+Raccolta dei documenti che spiegano **cosa facciamo, per chi, come lo diciamo e come Ã¨ costruito il sito** di Habla Smart (hablasmart.it).
 
-## Struttura
+Habla Smart nasce come blog di comunicazione. Dal 2026 Ã¨ una web agency: siti web, e-commerce Shopify e software su misura per commercianti, professionisti e aziende.
 
-- 00_management — roadmap, changelog, versioni
-- 01_brand — brand book, tone of voice, identità
-- 02_manuale_editoriale — moduli del manuale
-- 03_sop — procedure operative
-- 04_toolkit — canvas, checklist, template
-- 05_prompt_book — prompt operativi
-- 06_articles — articoli e dossier
-- 07_research_library — fonti, paper, libri
-- 08_knowledge_graph — nodi concettuali
-- 09_assets — immagini, schemi, materiali visivi
+## Indice
+
+| Cartella | Contenuto |
+|---|---|
+| `01_strategia/` | Posizionamento, clienti ideali, offerta e listino prezzi |
+| `02_tono_di_voce/` | Manuale di scrittura: come parla Habla Smart |
+| `03_sito/` | Documentazione tecnica e funzionale del sito hablasmart.it |
+| `04_portfolio/` | Schede dei progetti da mostrare |
+| `99_archivio_blog_comunicazione/` | Il vecchio blog di comunicazione, archiviato |
+
+## Come usarlo
+
+- Prima di scrivere un testo per il sito: leggi `02_tono_di_voce/`.
+- Prima di cambiare prezzi o servizi: aggiorna `01_strategia/` e poi il sito.
+- Ogni decisione importante si registra in `03_sito/decisioni.md`.
