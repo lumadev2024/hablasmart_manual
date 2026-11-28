@@ -21,7 +21,7 @@ Tradotto per il cliente:
 - se domani ti serve qualcosa di più (un gestionale, un'integrazione, un portale clienti) **non devi cambiare fornitore**;
 - parli con la persona che costruisce davvero, senza intermediari.
 
-> Messaggio chiave: *"Siti per attività locali, con la solidità di chi costruisce software per le banche."*
+> Messaggio chiave: *"Siti per attività locali, con la solidità di chi costruisce software in ambito finanziario."*
 
 ## Offerta
 
