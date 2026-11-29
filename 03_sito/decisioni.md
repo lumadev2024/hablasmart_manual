@@ -15,3 +15,5 @@
 | 2026-11-29 | Pagine SEO per categoria (non per città); pagine con città solo per Napoli e Campania | Pagine con città dove non si lavora sembrano fatte per Google e vengono penalizzate |
 | 2026-11-29 | Categoria di partenza: studi dentistici e sanitari | Esiste già un caso reale (Studio Giuffrè) |
 | 2026-11-29 | Blu di fondo del sito: **#0d1f3b** (prima #0a1424). Ciano #4cc9e8 invariato | Il blu precedente era quasi nero; confronto fatto con #0f2a52 e #12305e, scelta una via di mezzo prudente |
+| 2026-11-29 | Prezzi base: **sito vetrina da 800 €**, **e-commerce da 1.900 €** (prima 600 € e 1.800 €). Extra del calcolatore invariati | Decisione del titolare |
+| 2026-11-29 | Software su misura: nessun prezzo, pulsanti **WhatsApp** e **modulo di richiesta** in Prezzi, Servizi e calcolatore | Si vende dopo una chiamata di analisi |

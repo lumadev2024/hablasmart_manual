@@ -32,19 +32,21 @@ Tradotto per il cliente:
 | **Software su misura** | Aziende e attività strutturate | Gestionali, automazioni, integrazioni, portali: analisi del problema e sviluppo ad hoc |
 | **Assistenza e crescita** (opzionale) | Tutti | Manutenzione, aggiornamenti, modifiche, report mensile |
 
-## Listino prezzi di partenza (proposta, da confermare)
+## Listino prezzi di partenza
+
+**Aggiornato il 29/11/2026** su decisione del titolare: vetrina da 800 € (prima 600 €), e-commerce da 1.900 € (prima 1.800 €). Il software su misura non ha prezzo di listino: sul sito ci sono i pulsanti WhatsApp e modulo di richiesta.
 
 Vincolo: **mai sotto i 500 €**. Si pubblicano prezzi "da", per generare contatti qualificati.
 
 | Servizio | Prezzo pubblicato | Note |
 |---|---|---|
-| Sito vetrina | **da 600 €** | Fino a ~6 pagine. Più pagine o funzioni = preventivo. |
-| E-commerce Shopify | **da 1.800 €** | Setup, tema personalizzato, fino a un numero concordato di prodotti. |
+| Sito vetrina | **da 800 €** | Fino a ~6 pagine. Più pagine o funzioni = preventivo. |
+| E-commerce Shopify | **da 1.900 €** | Setup, tema personalizzato, fino a un numero concordato di prodotti. |
 | Software su misura | **su preventivo** (indicativamente da 3.000 €) | Dopo una chiamata di analisi gratuita. |
 | Assistenza | **da 29 €/mese** | Facoltativa. Rinnovo domini/hosting a parte. |
 
 Motivi della scelta:
-- 600 € è dentro la fascia indicata (500–800 €), sopra il minimo e non "da 500", che attirerebbe solo chi cerca il prezzo più basso.
+- Il prezzo di partenza resta sopra il minimo di 500 € e non "da 500", che attirerebbe solo chi cerca il prezzo più basso. (Valori precedenti: vetrina 600 €, e-commerce 1.800 €.)
 - Un e-commerce richiede molto più lavoro: il prezzo deve riflettere la differenza.
 - Il software su misura non si prezza a listino: si vende con la chiamata di analisi.
 

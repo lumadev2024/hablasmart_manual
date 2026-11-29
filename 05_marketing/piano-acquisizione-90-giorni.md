@@ -160,7 +160,7 @@ Porta: biglietto da visita, esempio del sito sul telefono, mai insistere se il d
 
 **Pulsanti:** [Calcola quanto costa] [Chiedi un preventivo gratuito] [Scrivici su WhatsApp]
 
-**Fascia sotto l'apertura:** Sito vetrina da 600 € · Risposta entro un giorno lavorativo · Prezzo scritto prima di iniziare · Soddisfatto o rifatto
+**Fascia sotto l'apertura:** Sito vetrina da 800 € · Risposta entro un giorno lavorativo · Prezzo scritto prima di iniziare · Soddisfatto o rifatto
 
 **Sezione 1: Ti riconosci?** (titolo)
 - **Il tuo sito non compare su Google.** Chi cerca "[trattamento] a [città]" trova altri studi.
@@ -182,14 +182,14 @@ Studio Dentistico Giuffrè, a Portici e Vico Equense: quattro generazioni di odo
 Link: `www.studiodentisticogianlucagiuffre.it`. Immagine: la copia dello schermo già usata in homepage.
 
 **Sezione 4: Quanto costa**
-Sito vetrina da 600 € (fino a circa 6 pagine). Più pagine, testi scritti da noi, foto professionali o un blog si aggiungono al prezzo e li vedi nel calcolatore. Assistenza facoltativa da 29 € al mese.
+Sito vetrina da 800 € (fino a circa 6 pagine). Più pagine, testi scritti da noi, foto professionali o un blog si aggiungono al prezzo e li vedi nel calcolatore. Assistenza facoltativa da 29 € al mese.
 [Pulsante: Calcola il prezzo del tuo studio]
 
 **Sezione 5: Come lavoriamo** (4 passi come in homepage)
 Ci parliamo → Preventivo chiaro per iscritto → Costruiamo con anteprima → Online e assistenza.
 
 **Sezione 6: Domande frequenti**
-- *Quanto costa un sito per uno studio dentistico?* Parte da 600 € per il sito vetrina. Il prezzo preciso dipende da quante pagine servono e da cosa vuoi dentro. Prova il calcolatore.
+- *Quanto costa un sito per uno studio dentistico?* Parte da 800 € per il sito vetrina. Il prezzo preciso dipende da quante pagine servono e da cosa vuoi dentro. Prova il calcolatore.
 - *Quanto tempo ci vuole?* Di solito poche settimane, da quando abbiamo testi e foto. Il tempo preciso è scritto nel preventivo.
 - *Devo preparare io i testi?* No. Ci racconti lo studio e li scriviamo noi. I testi medici li approvi tu.
 - *Il sito mi fa comparire primo su Google?* Nessuno può garantirlo, e non lo prometteremmo. Lo costruiamo perché sia veloce, chiaro e pronto per farti trovare da chi cerca quello che fai nella tua zona.
@@ -240,7 +240,7 @@ Ci parliamo → Preventivo chiaro per iscritto → Costruiamo con anteprima → 
 Titoli:
 1. Sito web per studi dentistici
 2. Ti trovano su Google
-3. Sito vetrina da 600 €
+3. Sito vetrina da 800 €
 4. Preventivo gratuito in 1 minuto
 5. Siti per dentisti e studi
 6. Risposta entro 1 giorno

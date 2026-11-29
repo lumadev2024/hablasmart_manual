@@ -10,6 +10,8 @@ Aggiorna `stato-lavori-2026-11-28.md`. Valgono ancora le regole di quel file (br
 - **Homepage con più rimandi al calcolatore** (commit `bfdcc20` e `8ebdd74`): voce "Calcola il prezzo" nel menu, pulsante dopo "Ti riconosci?", fascia "Quanto costerebbe a te?" sotto i servizi, pulsante nella sezione "Un sito fatto bene", fascia dopo i lavori, pulsante dopo "Quattro passi", pulsante dopo le FAQ, barra fissa su mobile con "Calcola il prezzo" come pulsante principale. Fascia con bordo pieno al posto della barra laterale.
 - **Hero**: tolto il pulsante "Calcola quanto costa" (commit `17465b8`). Restano "Chiedi un preventivo gratuito" e "Scrivici su WhatsApp".
 
+- **Prezzi**: vetrina da 800 €, e-commerce da 1.900 € su tutto il sito (config, calcolatore, Prezzi, home, pagina dentisti, cinque articoli del blog). Software su misura con pulsanti WhatsApp e modulo in Prezzi, Servizi e calcolatore (commit `fb7aeea`).
+
 ## Da fare (in ordine)
 
 1. **Riga di prova in `public.leads`** da cancellare: nome "TEST Prova Claude", email `test@example.com`. La cancellazione via MCP è stata rifiutata, va fatta dal pannello Supabase o approvando la richiesta.
