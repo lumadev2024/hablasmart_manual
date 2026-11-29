@@ -14,7 +14,7 @@ I clienti **non sono tecnici**. Il sito non deve parlare di tecnologie: deve par
 
 ## Cosa ci rende diversi
 
-Dietro Habla Smart c'è un **ingegnere del software con 12 anni di esperienza**, tra cui Accenture e oggi sviluppo Java in ambito finanziario.
+Dietro Habla Smart c'è un **ingegnere del software con 12 anni di esperienza**, in grandi multinazionali (nessun nome di azienda va citato) e oggi sviluppo Java in ambito finanziario.
 
 Tradotto per il cliente:
 - il sito è **veloce, sicuro e fatto bene**, non un template assemblato;
