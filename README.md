@@ -12,6 +12,7 @@ Habla Smart nasce come blog di comunicazione. Dal 2026 è una web agency: siti w
 | `02_tono_di_voce/` | Manuale di scrittura: come parla Habla Smart |
 | `03_sito/` | Documentazione tecnica e funzionale del sito hablasmart.it |
 | `04_portfolio/` | Schede dei progetti da mostrare |
+| `05_marketing/` | Strategia di marketing e acquisizione clienti, piano dei primi 90 giorni |
 | `99_archivio_blog_comunicazione/` | Il vecchio blog di comunicazione, archiviato |
 
 ## Come usarlo
