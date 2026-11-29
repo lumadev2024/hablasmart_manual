@@ -26,3 +26,11 @@
 - Nessuna libreria 3D o effetto vistoso: il tono deve restare da professionisti.
 - Skill installate a livello globale da github.com/freshtechbro/claudedesignskills: `motion-framer`, `modern-web-design` (solo documenti).
 - Database: attivata la protezione (RLS) sulla tabella `subscribers`; l'API usa la chiave di servizio, quindi non cambia nulla per il sito. Lead di prova ancora da cancellare.
+
+
+## 29/11/2026 - Logo e identità
+
+- Logo definitivo: monogramma H a nastro + scritta HABLASMART. Su sito: testata, footer, favicon, icona Apple, immagine di condivisione (`og-image.jpg`).
+- Palette del pacchetto grafico controllata: coincide con quella del sito (`#0d1f3b`, `#4cc9e8`, `#0a6f8a`).
+- Pacchetto completo salvato in `06_brand/`.
+- Tolta dal menu la voce "Calcola il prezzo" (resta nei pulsanti e nella barra fissa su telefono). Nessun nome di azienda nei testi (chi siamo).

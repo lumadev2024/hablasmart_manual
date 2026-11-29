@@ -20,3 +20,4 @@ Habla Smart nasce come blog di comunicazione. Dal 2026 è una web agency: siti w
 - Prima di scrivere un testo per il sito: leggi `02_tono_di_voce/`.
 - Prima di cambiare prezzi o servizi: aggiorna `01_strategia/` e poi il sito.
 - Ogni decisione importante si registra in `03_sito/decisioni.md`.
+- `06_brand/` — pacchetto grafico Habla Smart (logo, palette, biglietti, social) e regole d'uso

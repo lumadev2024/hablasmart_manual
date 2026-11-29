@@ -1,0 +1,7 @@
+HABLASMART — Executive Brand Assets
+
+White = fondo chiaro, simbolo scuro. Dark = fondo Midnight Blue, simbolo chiaro.
+Gli SVG originali sono conservati intatti. Gli SVG ritagliati cambiano soltanto la superficie di esportazione.
+La scritta è una ricostruzione in Lato Heavy / Light (Sora non disponibile in ambiente). I PDF sono in RGB. I biglietti hanno formato finale 85 × 54 mm, senza abbondanza: per stampa al vivo verificare le impostazioni del fornitore e aggiungere l’abbondanza richiesta.
+I PNG favicon sono esattamente delle dimensioni indicate nel nome. Gli ICO contengono 16, 32, 48 px. I file Canva derivano da importazione PDF, verificare la modificabilità dei testi prima dell’uso.
+I tre livelli SVG sono allineati sullo stesso viewBox, sovrapporli senza ridimensionamenti relativi.
