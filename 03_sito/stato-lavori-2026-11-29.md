@@ -16,7 +16,7 @@ Aggiorna `stato-lavori-2026-11-28.md`. Valgono ancora le regole di quel file (br
 2. **`public.subscribers` ha l'RLS disattivo.** Chiunque abbia la chiave anon può leggerla e modificarla (oggi 0 righe). Fix: `ALTER TABLE "public"."subscribers" ENABLE ROW LEVEL SECURITY;` e, se serve l'accesso con anon, aggiungere policy.
 3. **Calcolatore → richiesta**: verificare che dopo il calcolo ci sia un pulsante "Invia questo preventivo" che porta al form con i dati già riempiti. Se manca, aggiungerlo.
 4. **Nuovo logo**: scegliere tra le tre direzioni (vedi `05_marketing/sunto-strategia-marketing.md`), poi file definitivi: logo in alto, `favicon`, immagine per le condivisioni.
-5. **Pagina "Siti web per studi dentistici"** sul sito (testi in `05_marketing/piano-acquisizione-90-giorni.md`, punto 3).
+5. ~~Pagina "Siti web per studi dentistici"~~ **fatta** (commit `ef7648f` del sito): `/siti-web-per-studi-dentistici/`, con dati strutturati FAQ e Service, link da Servizi e dal piè di pagina. Restano da scrivere la frase vera del dott. Giuffrè (quando c'è la recensione) e le pagine per nutrizionisti, fisioterapisti e Napoli.
 6. Misurazione: Google Analytics con eventi su invio del form e clic su WhatsApp.
 7. Dal file del 28/11 restano: tempi di consegna nella pagina Prezzi; `public/og-image.jpg` mancante; privacy e cookie da far rivedere; grafia "IT Spill"; screenshot L'Ottico quando online; ritratto per Chi siamo; file vecchi in `public/` da rimuovere con l'ok del titolare; disco C quasi pieno.
 8. Pubblicazione: merge su `main` solo dopo "pubblica" esplicito.
