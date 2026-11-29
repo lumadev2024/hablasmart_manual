@@ -150,7 +150,7 @@ Porta: biglietto da visita, esempio del sito sul telefono, mai insistere se il d
 **Cosa non fare:** non creare la stessa pagina per decine di città. Le pagine con la città si fanno solo per Napoli e Campania.
 
 **Tag title:** `Siti web per studi dentistici | Habla Smart` (43 caratteri)
-**Meta description:** `Ti facciamo un sito che porta pazienti in studio: veloce, chiaro, con scheda Google e pulsante per prenotare. Da 600 €. Preventivo gratuito.` (circa 140 caratteri)
+**Meta description:** `Ti facciamo un sito che porta pazienti in studio: veloce, chiaro, con scheda Google e pulsante per prenotare. Da 800 €. Preventivo gratuito.` (circa 140 caratteri)
 
 ### Testo della pagina (bozza nel tono del sito)
 
@@ -261,7 +261,7 @@ Descrizioni:
 **Obiettivo:** traffico verso `/siti-web-per-studi-dentistici/` (non moduli istantanei, che portano contatti più freddi).
 **Pubblico:** Campania e, in un secondo gruppo, resto d'Italia. Interessi o professione legati a odontoiatria e studi medici (da provare: la precisione dell'interesse è limitata, quindi si guarda cosa funziona). Età 30-65.
 **Formato:** una immagine statica con la copia dello schermo del sito dello Studio Giuffrè e una frase. Niente video.
-**Testo del post:** "Se chi cerca un dentista su Google non ti trova, va dal collega. Facciamo il sito che ti fa trovare e ti fa contattare. Da 600 €. Calcola il prezzo in un minuto."
+**Testo del post:** "Se chi cerca un dentista su Google non ti trova, va dal collega. Facciamo il sito che ti fa trovare e ti fa contattare. Da 800 €. Calcola il prezzo in un minuto."
 **Pulsante:** "Scopri di più" o "Invia messaggio" (WhatsApp).
 **Durata del test:** 4 settimane. Confronta con Google il costo per ogni richiesta ricevuta (form o WhatsApp).
 **Prima di partire:** banner cookie a posto (il pixel di Meta lo richiede); verifica sul sito di Meta le regole sulle pubblicità prima di pubblicare.
