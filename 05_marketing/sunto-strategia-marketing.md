@@ -56,7 +56,7 @@ Ordine dei canali, dal più veloce al più lento:
 
 ## Logo: direzioni scelte da valutare
 
-Il logo attuale è solo testo, troppo semplice. Sono state preparate tre direzioni con la palette del sito (blu notte `#0a1424`, ciano `#4cc9e8`, teal `#0a6f8a`, grigio freddo `#a9b8ce`):
+Il logo attuale è solo testo, troppo semplice. Sono state preparate tre direzioni con la palette del sito (blu notte `#0d1f3b` (nuovo dal 29/11, prima `#0a1424`), ciano `#4cc9e8`, teal `#0a6f8a`, grigio freddo `#a9b8ce`):
 
 1. **Fumetto che scrive**: fumetto ciano con tre puntini ("sta scrivendo"). Preferita di Claude.
 2. **Monogramma H**: H geometrica con barra centrale ciano e quadratino ciano di notifica.

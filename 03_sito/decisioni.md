@@ -14,3 +14,4 @@
 | 2026-11-29 | Acquisizione: contatto diretto e passaparola da subito, Google Ads dalla settimana 3 (150 €/mese), Meta come test (50 €/mese), social organici al minimo | Budget 200 €/mese; il contatto diretto porta i primi clienti più in fretta |
 | 2026-11-29 | Pagine SEO per categoria (non per città); pagine con città solo per Napoli e Campania | Pagine con città dove non si lavora sembrano fatte per Google e vengono penalizzate |
 | 2026-11-29 | Categoria di partenza: studi dentistici e sanitari | Esiste già un caso reale (Studio Giuffrè) |
+| 2026-11-29 | Blu di fondo del sito: **#0d1f3b** (prima #0a1424). Ciano #4cc9e8 invariato | Il blu precedente era quasi nero; confronto fatto con #0f2a52 e #12305e, scelta una via di mezzo prudente |
